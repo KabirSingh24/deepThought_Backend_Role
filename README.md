@@ -1,7 +1,7 @@
 # DeepThought Backend Assignment – Event Management API
 
 **Candidate:** Kabir Singh  
-**Role Applied:** Backend Engineering Intern  
+**Role Applied:** Backend Developer  
 **Tech Stack:** Node.js, Express.js, MongoDB  
 
 ---
